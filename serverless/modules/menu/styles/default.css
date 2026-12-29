@@ -4,7 +4,7 @@
 #mainnav a img { width: 1.75rem; height: 1.75rem; object-fit: contain; background: #fff; border-radius: .35rem; }
 #mainnav ul[data-menu-for=container] { display: flex; gap: .25rem; }
 #mainnav li.menu { position: relative; }
-#mainnav li.menu > ul { display: none; position: absolute; top: 100%; left: 0; min-width: 24rem; padding: .5rem; background: var(--card); border: 1px solid var(--line); border-radius: .75rem; box-shadow: 0 12px 30px rgb(16 42 67 / .18); }
+#mainnav li.menu > ul { display: none; position: absolute; top: 100%; right: 0; min-width: 24rem; padding: .5rem; background: var(--card); border: 1px solid var(--line); border-radius: .75rem; box-shadow: 0 12px 30px rgb(16 42 67 / .18); }
 #mainnav li.menu:hover > ul, #mainnav li.menu:focus-within > ul { display: block; }
 #mainnav li.menu li.menu a { padding: .4rem .75rem; }
 /* Second line under each submenu entry */
