@@ -1,4 +1,4 @@
-﻿var Wokhan = {
+var Wokhan = {
     ServerLess: {
         IsBundled: false,
         Pages: [],
@@ -79,6 +79,7 @@
                     var pid = location.hash.substr(1);
                     if (Wokhan.ServerLess.Engine._currentpage === null || pid !== Wokhan.ServerLess.Engine._currentpage.id) {
                         Wokhan.ServerLess.Engine.openpage(pid);
+                        window.scrollTo(0, 0);
                     }
                 });
                 //TODO: change
@@ -90,6 +91,14 @@
                 var page = pageorid.style ? pageorid : document.getElementById(pageorid);
                 var pageidx = Wokhan.ServerLess.Pages.indexOf(page);
                 var cpageidx = Wokhan.ServerLess.Pages.indexOf(this._currentpage);
+
+                // Unknown anchor: stay on the current page, or show the first one on load
+                if (pageidx < 0) {
+                    if (this._currentpage === null) {
+                        this.openpage(Wokhan.ServerLess.Pages[0]);
+                    }
+                    return;
+                }
 
                 if (Wokhan.ServerLess.Actions.PageLoad) {
                     Wokhan.ServerLess.Actions.PageLoad(page, pageidx);

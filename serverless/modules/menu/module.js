@@ -1,4 +1,4 @@
-﻿Wokhan.ServerLess.Modules.add(
+Wokhan.ServerLess.Modules.add(
     {
         name: "menu",
         type: Wokhan.ServerLess.Modules.Types.Global,
@@ -8,12 +8,30 @@
         settingsKeys: ["caption", "static", "image"],
         init: function () {
             Wokhan.ServerLess.Engine.addCSS(this.name + "/styles/default.css");
+            this.initToggle();
             Wokhan.ServerLess.Actions.PageOpen.push(function (page, pageidx, cpageidx) {
                 if (page.id === "menu") {
                     return true;
                 } else {
                     Wokhan.ServerLess.Engine._openpagedefault(page, pageidx, cpageidx);
                 }
+            });
+        },
+        initToggle: function () {
+            const button = document.querySelector(".menutoggle");
+            if (!button) {
+                return;
+            }
+            const nav = document.getElementById(button.getAttribute("aria-controls"));
+            const setOpen = function (open) {
+                nav.classList.toggle("open", open);
+                button.setAttribute("aria-expanded", open);
+            };
+            button.addEventListener("click", function () { setOpen(!nav.classList.contains("open")); });
+            window.addEventListener("hashchange", function () {
+                setOpen(false);
+                // Lets the desktop dropdown close once an entry has been picked
+                if (document.activeElement) { document.activeElement.blur(); }
             });
         },
         apply: function (container, parent, prvallmenu) {
@@ -48,12 +66,13 @@
                 const img = marker.getAttribute("data-menu-image");
                 if (img !== null) {
                     let xtimg;
-                    if (typeof(img) === "string" && img.startsWith("fa")) {
+                    if (img.startsWith("fa")) {
                         xtimg = document.createElement("i");
                         xtimg.className = img;
                     } else {
                         xtimg = document.createElement("img");
                         xtimg.src = img;
+                        xtimg.alt = "";
                     }
                     mlnk.appendChild(xtimg);
                 }
@@ -67,22 +86,14 @@
 
                 menuContainer.appendChild(li);
                 
-                if (marker.className.indexOf("page") !== -1) {
-                    li.addEventListener("click", (function () { var b = marker.id; return function () { document.location.hash = b; }; })(), true);
+                // Real links keep the menu usable with a keyboard
+                if (marker.classList.contains("page")) {
+                    mlnk.href = "#" + marker.id;
+                } else {
+                    mlnk.tabIndex = 0;
                 }
-                
+
                 this.apply(marker, li, allmenu);
-                
-                /*
-                if (marker.getAttribute("data-menu-static") !== null) {
-                    // Copies a clone into the page (since the clone should move with the latter when turning page, keeping the original in place)
-                    var clone = ms.cloneNode(true);
-                    if (marker.className.indexOf("page") != -1) {
-                        clone.addEventListener("click", function () { document.location.hash = this.getAttribute("data-menu-linkid"); }, true);
-                    }
-                    p.insertBefore(clone, p.firstChild);
-                    ms.className += " shadow";
-                }*/
             }
         }
     });

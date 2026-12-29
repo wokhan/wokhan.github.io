@@ -1,48 +1,41 @@
-﻿<!DOCTYPE html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
     <title>Wokhan Solutions</title>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="shortcut icon" type="image/ico" href="favicon.ico" />
+    <meta name="description" content="Apps and libraries by Wokhan Solutions: BudGest, WFN, QuAnalyzer and more." />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="alternate icon" type="image/x-icon" href="favicon.ico" />
     <link rel="stylesheet" type="text/css" href="style/style.css" />
-    <script src="https://kit.fontawesome.com/ef44d9881b.js" crossorigin="anonymous"></script>
     <script id="serverlesscore" type="text/javascript" src="serverless/core.js" defer data-serverless-script="normal" data-modules="menu,imageboard,external"></script>
 </head>
 <body>
-    <div id="container">
-        <div id="fixedbg"></div>
-        <div class="header">
-            <div class="logo">
-                <img src="content/assets/logo.png" /><span style="text-align: left; display: inline-block"><span style="font-size: 1.3em; font-weight: bold; display: block;">Wokhan</span><span style="color: gray; font-size: 1.2em; font-weight: bold; margin-left: 30px; line-height: 10px; display: inline-block;">Solutions</span></span>
-            </div>
-            <ul id="headermenu">
-                <li class="mobilemenu" id="menu">
-                    <a id="menutoggleon" href="#menu"></a>
-                    <a id="menutoggleoff" href="#menuoff"></a>
-                    <div class="menuscroll">
-                        <ul data-menu-for="container"></ul>
-                    </div>
-                </li>
-            </ul>
+    <header class="header">
+        <div class="wrap headerbar">
+            <a class="logo" href="#home"><img src="content/assets/logo.svg" alt="" width="40" height="40" /><span>Wokhan <span class="muted">Solutions</span></span></a>
+            <button type="button" class="menutoggle" aria-label="Menu" aria-expanded="false" aria-controls="mainnav"><span></span></button>
+            <nav id="mainnav"><ul data-menu-for="container"></ul></nav>
         </div>
-        <div id="home" class="page" data-external-contentid="home" data-external-defer="true" data-modules-menu title="Home" data-menu-image="fas fa-home"></div>
-        <div id="software" title="Software" data-modules-menu data-menu-image="far fa-window-restore">
-            <div id="software_quanalyzer" class="page" data-external-contentid="software_quanalyzer" data-external-defer="true" data-modules-menu title="QuAnalyzer" data-description="A tool to compare, analyze, test... heterogeneous data sources" data-menu-image="content/assets/quanalyzer.png"></div>
-            <div id="software_wfn" class="page" data-external-contentid="software_wfn" data-external-defer="true" data-modules-menu title="WFN" data-description="A simple yet powerful Windows embedded firewall extender" data-menu-image="content/assets/wfn.png"></div>
-            <div id="software_tiles" class="page" data-external-contentid="software_tiles" data-external-defer="true" data-modules-menu title="Smart Tiles" data-description="The ultimate live tile for the Windows UWP calendar" data-menu-image="content/assets/tiles.png"></div>
-            <div id="software_dwsd" class="page" data-external-contentid="software_dwsd" data-external-defer="true" data-modules-menu title="Dynamic Web Service Driver for LINQPad" data-description="An additional driver for the LINQPad tool" data-menu-image="content/assets/LINQPad.png"></div>
-            <div id="software_archives" class="page" data-external-contentid="software_archives" data-external-defer="true" data-modules-menu title="Archives" data-description="Oldies from Wokhan Solutions" data-menu-image="fas fa-archive"></div>
+    </header>
+    <main id="container">
+        <div id="home" class="page" data-external-contentid="home" data-external-defer="true" data-modules-menu title="Home"></div>
+        <div id="software" title="Software" data-modules-menu>
+            <div id="software_budgest" class="page" data-external-contentid="software_budgest" data-external-defer="true" data-modules-menu title="BudGest" data-description="Your budget, on your device" data-menu-image="content/assets/budgest.svg"></div>
+            <div id="software_wfn" class="page" data-external-contentid="software_wfn" data-external-defer="true" data-modules-menu title="WFN" data-description="A Windows embedded firewall extender" data-menu-image="content/assets/wfn.png"></div>
+            <div id="software_quanalyzer" class="page" data-external-contentid="software_quanalyzer" data-external-defer="true" data-modules-menu title="QuAnalyzer" data-description="Compare, analyze and test data sources" data-menu-image="content/assets/quanalyzer.png"></div>
+            <div id="software_dwsd" class="page" data-external-contentid="software_dwsd" data-external-defer="true" data-modules-menu title="Web Service Driver for LINQPad" data-description="An additional driver for LINQPad" data-menu-image="content/assets/LINQPad.png"></div>
+            <div id="software_tiles" class="page" data-external-contentid="software_tiles" data-external-defer="true" data-modules-menu title="Smart Tiles" data-description="Discontinued" data-menu-image="content/assets/tiles.png"></div>
+            <div id="software_archives" class="page" data-external-contentid="software_archives" data-external-defer="true" data-modules-menu title="Archives" data-description="Oldies from Wokhan Solutions"></div>
         </div>
-        <div id="lab" class="page" data-external-contentid="lab" data-external-defer="true" data-modules-menu title="Libraries" data-menu-image="fas fa-toolbox"></div>
-        <div id="about" class="page" data-external-contentid="about" data-external-defer="true" data-modules-menu title="About" data-menu-image="far fa-question-circle"></div>
-    </div>
-    <div class="footer">
-        &copy; Wokhan Solutions 2017 - All rights reserved. Hosted on GitHub 
-        <div style="float:right; padding: 5px">
-            <iframe title="Twitter Follow Button" class="twitter-follow-button twitter-follow-button-rendered" id="twitter-widget-0" src="https://platform.twitter.com/widgets/follow_button.c6def25548e9590b13abaa1b3330b811.en.html#dnt=false&amp;id=twitter-widget-0&amp;lang=en&amp;screen_name=jrm_slb&amp;show_count=false&amp;show_screen_name=true&amp;size=m&amp;time=1475776194226" frameborder="0" scrolling="no" style="width: 133px; height: 20px; visibility: visible; position: static;" allowtransparency="true" data-screen-name="jrm_slb"></iframe>
-            <!--<script src="http://platform.twitter.com/widgets.js" charset="utf-8" async=""></script>-->
+        <div id="lab" class="page" data-external-contentid="lab" data-external-defer="true" data-modules-menu title="Libraries"></div>
+        <div id="about" class="page" data-external-contentid="about" data-external-defer="true" data-modules-menu title="About"></div>
+    </main>
+    <footer class="footer">
+        <div class="wrap">
+            <span>&copy; 2026 Wokhan Solutions. Hosted on GitHub.</span>
+            <span><a href="https://github.com/wokhan">GitHub</a> · <a href="https://www.linkedin.com/in/jerome-saliba/">LinkedIn</a></span>
         </div>
-    </div>
+    </footer>
 </body>
 </html>
