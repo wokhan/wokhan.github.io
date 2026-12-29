@@ -1,5 +1,7 @@
-// Fetches the content of an element and mounts the modules it uses
+// Fetches the Markdown content of an element and mounts the modules it uses.
+// HTML is allowed in those files, so only load content you wrote yourself.
 import { mountAll } from "./loader.js";
+import { marked } from "./vendor/marked.js";
 
 export async function renderContent(element, engine, signal) {
     const name = element.dataset.content;
@@ -8,11 +10,11 @@ export async function renderContent(element, engine, signal) {
 
     try {
         // "no-cache" still uses the browser cache, after checking the file has not changed
-        const response = await fetch("content/" + name + ".html", { cache: "no-cache", signal: signal });
+        const response = await fetch("content/" + name + ".md", { cache: "no-cache", signal: signal });
         if (!response.ok) {
             throw new Error("HTTP " + response.status);
         }
-        inner.innerHTML = await response.text();
+        inner.innerHTML = marked.parse(await response.text());
     } catch (error) {
         if (error.name === "AbortError") {
             return function () { };

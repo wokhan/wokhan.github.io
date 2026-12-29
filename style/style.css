@@ -34,8 +34,9 @@ img { max-width: 100%; border: 0; }
 #container { flex: 1; }
 .page { display: none; }
 .page_active { display: block; }
-.page_content { padding-bottom: 3rem; }
-.page_content > .wrap { padding-top: 2.5rem; }
+.page_content { padding: 2.5rem 0 3rem; }
+.page_content > :not(.hero) { width: calc(100% - 3rem); max-width: 67rem; margin-left: auto; margin-right: auto; }
+.page_content > .hero:first-child { margin-top: -2.5rem; }
 
 /* Footer */
 .footer { border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
