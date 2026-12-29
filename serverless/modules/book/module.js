@@ -1,45 +1,18 @@
-﻿Wokhan.ServerLess.Modules.add(
-    {
-        name: "book",
-        friendlyName: "Book",
-        icon: "",
-        description: "",
-        type: Wokhan.ServerLess.Modules.Types.Global,
-        settingsKeys: [],
-        init: function () {
-            Wokhan.ServerLess.Actions.PageOpen.push(this.openpage);
-        },
-        apply: function (container) {
-            if (Wokhan.ServerLess.Engine.CheckApplied(this, container)) {
-                return;
-            }
-
-            let fx = Wokhan.ServerLess.Pages.length * 2;
-            let fy = Wokhan.ServerLess.Pages.length * 2;
-            let zi = 100;
-            for (let i = 0; i < Wokhan.ServerLess.Pages.length; i++) {
-                Wokhan.ServerLess.Pages[i].style.zIndex = (zi--);
-                Wokhan.ServerLess.Pages[i].style.bottom = (fx -= 2) + "px";
-                Wokhan.ServerLess.Pages[i].style.right = (fy -= 2) + "px";
-            }
-        },
-        openpage: function (page, pageidx, cpageidx) {
-            let pagex;
-            if (pageidx < cpageidx) {
-                for (let i = cpageidx; i >= pageidx; i--) {
-                    pagex = Wokhan.ServerLess.Pages[i];
-                    pagex.style.zIndex = pagex.style.zIndex_bk;
-                    pagex.style.transitionDelay = 0.1 * (cpageidx - i) + "s";
-                    pagex.className = pagex.className.replace(" page_active", "");
-                }
-            } else {
-                for (let i = cpageidx; i < pageidx; i++) {
-                    pagex = Wokhan.ServerLess.Pages[i];
-                    pagex.style.zIndex_bk = pagex.style.zIndex;
-                    pagex.style.zIndex = 100;
-                    pagex.style.transitionDelay = 0.1 * (cpageidx - i) + "s";
-                    pagex.className += " page_active";
-                }
-            }
-        }
-    });
+// Page turning effect: pages are stacked, and the ones before the current one are turned.
+// Usage: data-module="book" on any element of index.html
+export default {
+    styles: true,
+    setup(engine) {
+        const turn = function (current) {
+            const index = engine.pages.indexOf(current);
+            engine.pages.forEach(function (page, i) {
+                page.style.zIndex = engine.pages.length - i;
+                page.style.transitionDelay = Math.max(0, index - i - 1) * 0.1 + "s";
+                page.classList.toggle("turned", i < index);
+            });
+        };
+        document.getElementById("container").classList.add("book");
+        engine.on("page:open", function (detail) { turn(detail.page); });
+    },
+    mount() { }
+};

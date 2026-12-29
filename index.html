@@ -8,28 +8,28 @@
     <link rel="icon" type="image/svg+xml" href="favicon.svg" />
     <link rel="alternate icon" type="image/x-icon" href="favicon.ico" />
     <link rel="stylesheet" type="text/css" href="style/style.css" />
-    <script id="serverlesscore" type="text/javascript" src="serverless/core.js" defer data-serverless-script="normal" data-modules="menu,imageboard,external"></script>
+    <script type="module" src="serverless/core.js"></script>
 </head>
 <body>
     <header class="header">
         <div class="wrap headerbar">
             <a class="logo" href="#home"><img src="content/assets/logo.svg" alt="" width="40" height="40" /><span>Wokhan <span class="muted">Solutions</span></span></a>
             <button type="button" class="menutoggle" aria-label="Menu" aria-expanded="false" aria-controls="mainnav"><span></span></button>
-            <nav id="mainnav"><ul data-menu-for="container"></ul></nav>
+            <nav id="mainnav" data-module="menu"></nav>
         </div>
     </header>
     <main id="container">
-        <div id="home" class="page" data-external-contentid="home" data-external-defer="true" data-modules-menu title="Home"></div>
-        <div id="software" title="Software" data-modules-menu>
-            <div id="software_budgest" class="page" data-external-contentid="software_budgest" data-external-defer="true" data-modules-menu title="BudGest" data-description="Your budget, on your device" data-menu-image="content/assets/budgest.png"></div>
-            <div id="software_wfn" class="page" data-external-contentid="software_wfn" data-external-defer="true" data-modules-menu title="WFN" data-description="A Windows embedded firewall extender" data-menu-image="content/assets/wfn.png"></div>
-            <div id="software_quanalyzer" class="page" data-external-contentid="software_quanalyzer" data-external-defer="true" data-modules-menu title="QuAnalyzer" data-description="Compare, analyze and test data sources" data-menu-image="content/assets/quanalyzer.png"></div>
-            <div id="software_dwsd" class="page" data-external-contentid="software_dwsd" data-external-defer="true" data-modules-menu title="Web Service Driver for LINQPad" data-description="An additional driver for LINQPad" data-menu-image="content/assets/LINQPad.png"></div>
-            <div id="software_tiles" class="page" data-external-contentid="software_tiles" data-external-defer="true" data-modules-menu title="Smart Tiles" data-description="Discontinued" data-menu-image="content/assets/tiles.png"></div>
-            <div id="software_archives" class="page" data-external-contentid="software_archives" data-external-defer="true" data-modules-menu title="Archives" data-description="Oldies from Wokhan Solutions"></div>
+        <div id="home" class="page" data-content="home" data-menu data-title="Home"></div>
+        <div id="software" data-title="Software" data-menu>
+            <div id="software_budgest" class="page" data-content="software_budgest" data-menu data-title="BudGest" data-description="Your budget, on your device" data-menu-image="content/assets/budgest.png"></div>
+            <div id="software_wfn" class="page" data-content="software_wfn" data-menu data-title="WFN" data-description="A Windows embedded firewall extender" data-menu-image="content/assets/wfn.png"></div>
+            <div id="software_quanalyzer" class="page" data-content="software_quanalyzer" data-menu data-title="QuAnalyzer" data-description="Compare, analyze and test data sources" data-menu-image="content/assets/quanalyzer.png"></div>
+            <div id="software_dwsd" class="page" data-content="software_dwsd" data-menu data-title="Web Service Driver for LINQPad" data-description="An additional driver for LINQPad" data-menu-image="content/assets/LINQPad.png"></div>
+            <div id="software_tiles" class="page" data-content="software_tiles" data-menu data-title="Smart Tiles" data-description="Discontinued" data-menu-image="content/assets/tiles.png"></div>
+            <div id="software_archives" class="page" data-content="software_archives" data-menu data-title="Archives" data-description="Oldies from Wokhan Solutions"></div>
         </div>
-        <div id="lab" class="page" data-external-contentid="lab" data-external-defer="true" data-modules-menu title="Libraries"></div>
-        <div id="about" class="page" data-external-contentid="about" data-external-defer="true" data-modules-menu title="About"></div>
+        <div id="lab" class="page" data-content="lab" data-menu data-title="Libraries"></div>
+        <div id="about" class="page" data-content="about" data-menu data-title="About"></div>
     </main>
     <footer class="footer">
         <div class="wrap">

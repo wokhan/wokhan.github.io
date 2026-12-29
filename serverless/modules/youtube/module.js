@@ -1,44 +1,26 @@
-﻿Wokhan.ServerLess.Modules.add(
-    {
-        name: "youtube",
-        friendlyName: "Simple YouTube player",
-        icon: "",
-        description: "",
-        settingsKeys: ["id", "picture"],
-        init: function () {
-            Wokhan.ServerLess.Engine.addCSS(this.name + "/styles/default.css");
-        },
-        apply: function (container) {
-            if (Wokhan.ServerLess.Engine.CheckApplied(this, container)) {
-                return;
-            }
+// A video preview which becomes a player on click.
+// Options: data-id, data-picture, data-title
+function play(owner) {
+    const frame = document.createElement("iframe");
+    frame.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(owner.dataset.id) + "?rel=0&autoplay=1";
+    frame.title = owner.dataset.title || "Video";
+    frame.allow = "autoplay; encrypted-media; picture-in-picture";
+    frame.allowFullscreen = true;
+    owner.replaceChildren(frame);
+    owner.classList.add("playing");
+}
 
-            var divs = container.querySelectorAll("[data-module-youtube]");
-            for (var i = 0; i < divs.length; i++) {
-                var div = divs[i];
-                div.className += " video";
-                var youtubeId = div.getAttribute("data-youtube-id");
-                var youtubePic = div.getAttribute("data-youtube-picture") || "0";
-                var img = document.createElement("img");
-                img.style.width = "100%";
-                img.style.height = "100%";
-                img.src = "http://img.youtube.com/vi/" + youtubeId + "/" + youtubePic + ".jpg";
-                div.appendChild(img);
-                div.className += " video";
-                div.addEventListener("click", function () { Wokhan.ServerLess.Modules.get("youtube").play(this); });
-            }
-        },
-        play: function (owner) {
-            var playerFrame = document.createElement("iframe");
-            var id = owner.getAttribute("data-youtube-id");
-            playerFrame.style.border = "none";
-            playerFrame.frameborder = "0";
-            playerFrame.width = owner.style.width;
-            playerFrame.height = owner.style.height;
-            playerFrame.allowfullscreen = "true";
-            playerFrame.src = "https://www.youtube.com/embed/" + id + "?rel=0&autoplay=1";
-            owner.removeChild(owner.querySelector("img"));
-            owner.appendChild(playerFrame);
-            owner.className += " playing";
-        }
-    });
+export default {
+    styles: true,
+    mount(element) {
+        element.classList.add("video");
+        const preview = document.createElement("button");
+        preview.type = "button";
+        const image = document.createElement("img");
+        image.src = "https://img.youtube.com/vi/" + encodeURIComponent(element.dataset.id) + "/" + (element.dataset.picture || "0") + ".jpg";
+        image.alt = "Play " + (element.dataset.title || "video");
+        preview.appendChild(image);
+        preview.addEventListener("click", function () { play(element); });
+        element.replaceChildren(preview);
+    }
+};

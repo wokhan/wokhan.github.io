@@ -1,21 +1,6 @@
-﻿
-.video {
-    position: relative;
-}
-
-    .video::before {
-        content: attr(data-youtube-title);
-        display: block;
-    }
-
-    .video::after {
-        position: absolute;
-        top: 90px;
-        left: 150px;
-        content: url(../images/YouTube-icon-full_color.png);
-        display: block;
-    }
-
-    .video.playing::after {
-        display: none;
-    }
+.video { position: relative; max-width: 40rem; }
+.video[data-title]::before { content: attr(data-title); display: block; }
+.video button { position: relative; display: block; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; }
+.video button img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.video button::after { content: url(../images/YouTube-icon-full_color.png); position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); }
+.video iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; }

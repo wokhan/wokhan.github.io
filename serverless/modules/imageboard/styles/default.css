@@ -1,7 +1,7 @@
 .imageboard { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(17.5rem, 100%), 1fr)); gap: 1.25rem; align-items: start; }
 .imageboard .imgcontainer { display: flex; flex-direction: column; gap: .4rem; }
 .imageboard img { width: 100%; height: auto; object-fit: contain; border: 1px solid var(--line); border-radius: .75rem; background: #fff; }
-.imageboard[data-imageboard-zoomable] img { cursor: zoom-in; }
+.imageboard[data-zoomable] img { cursor: zoom-in; }
 .imageboard .imgtitle { font-size: .85rem; color: var(--muted); text-align: center; }
 
 #zoomedImg { position: fixed; inset: 0; margin: auto; max-width: 94vw; max-height: 90vh; z-index: 2000; border-radius: .5rem; box-shadow: 0 0 0 100vmax rgb(0 0 0 / .75); cursor: zoom-out; transition: opacity .2s ease, transform .2s ease; }

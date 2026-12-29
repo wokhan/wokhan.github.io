@@ -1,62 +1,68 @@
-﻿Wokhan.ServerLess.Modules.add(
-    {
-        name: "music",
-        friendlyName: "Simple music player",
-        icon: "",
-        description: "",
-        settingsKeys: ["trackid", "storeids", "albumids"],
-        init: function () {
-            Wokhan.ServerLess.Engine.addCSS(this.name + "/styles/default.css");
-        },
-        apply: function (container) {
-            if (Wokhan.ServerLess.Engine.CheckApplied(this, container)) {
-                return;
-            }
+// Album with a track list and store links.
+// Options: data-albumid, data-storeids ("deezer=123;spotify=456")
+const stores = {
+    deezer: "https://www.deezer.com/album/",
+    emusic: "https://www.emusic.com/album/-/-/",
+    spotify: "https://play.spotify.com/album/",
+    itunes: "https://itunes.apple.com/fr/album/",
+    amazon: "https://www.amazon.fr/dp/",
+    qobuz: "https://www.qobuz.com/fr-fr/album/dummy/"
+};
+let player = null;
 
-            var albums = container.querySelectorAll("[data-module-music]");
-            for (var i = 0; i < albums.length; i++) {
-                albums[i].className += " album";
-                this.addStoreLinks(albums[i]);
-                var tracks = albums[i].querySelectorAll("ul > li");
-                for (var j = 0; j < tracks.length; j++) {
-                    tracks[j].setAttribute("data-music-trackid", j + 1);
-                    tracks[j].addEventListener("click", function () { Wokhan.ServerLess.Modules.get("music").playAudio(this); });
-                }
-            }
-        },
-        storesLinks: {
-            deezer: "http://www.deezer.com/album/",
-            emusic: "http://www.emusic.com/album/-/-/",
-            spotify: "https://play.spotify.com/album/",
-            itunes: "https://itunes.apple.com/fr/album/",
-            amazon: "https://www.amazon.fr/dp/",
-            qobuz: "http://www.qobuz.com/fr-fr/album/dummy/"
-        },
-        addStoreLinks: function (album) {
-            var stores = album.getAttribute("data-music-storeids");
-            if (stores) {
-                var divStores = document.createElement("div");
-                divStores.className = "albumstores";
-                album.appendChild(divStores);
-                var storespl = stores.split(';');
-                for (var i = 0; i < storespl.length; i++) {
-                    var storeval = storespl[i].split("=");
-                    var astore = document.createElement("a");
-                    astore.className = storeval[0];
-                    astore.target = "_blank";
-                    astore.href = this.storesLinks[storeval[0]] + storeval[1];
-                    //astore.innerHTML = storeval[0];
-                    divStores.appendChild(astore);
-                }
-            }
-        },
+function play(albumid, trackid) {
+    if (!player) {
+        player = document.createElement("audio");
+        player.id = "audioPlayer";
+        player.controls = true;
+        document.body.appendChild(player);
+    }
+    player.src = "https://player.zimbalam.com/fulls/" + albumid + "-" + trackid + ".mp3";
+    player.play().catch(function (error) { console.warn(error.message); });
+}
 
-        playAudio: function (owner) {
-            var albumid = owner.parentNode.parentNode.getAttribute("data-music-albumid");
-            var trackid = owner.getAttribute("data-music-trackid");
-            var audioPlayer = document.getElementById("audioPlayer");
-            audioPlayer.src = "http://player.zimbalam.com/fulls/" + albumid + "-" + trackid + ".mp3";
-            //audioPlayer.src = "content/mzic/" + albumid + "/" + trackid + ".mp3";
-            audioPlayer.play();
+function addStoreLinks(album) {
+    if (!album.dataset.storeids) {
+        return;
+    }
+    const list = document.createElement("div");
+    list.className = "albumstores";
+    for (const entry of album.dataset.storeids.split(";")) {
+        const [store, id] = entry.split("=");
+        if (!stores[store]) {
+            continue;
         }
-    });
+        const link = document.createElement("a");
+        link.className = store;
+        link.target = "_blank";
+        link.href = stores[store] + id;
+        link.title = store;
+        list.appendChild(link);
+    }
+    album.appendChild(list);
+}
+
+export default {
+    styles: true,
+    mount(album) {
+        album.classList.add("album");
+        addStoreLinks(album);
+        album.querySelectorAll("ul > li").forEach(function (track, index) {
+            track.tabIndex = 0;
+            const start = function () { play(album.dataset.albumid, index + 1); };
+            track.addEventListener("click", start);
+            track.addEventListener("keydown", function (e) {
+                if (e.key === "Enter") {
+                    start();
+                }
+            });
+        });
+    },
+    unmount() {
+        if (player) {
+            player.pause();
+            player.remove();
+            player = null;
+        }
+    }
+};

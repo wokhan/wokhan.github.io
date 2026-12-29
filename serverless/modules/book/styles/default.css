@@ -1,0 +1,4 @@
+.book { position: relative; perspective: 2000px; }
+.book > .page, .book .page { display: block; position: absolute; inset: 0; background: var(--bg); transform-origin: left; transition: transform .6s ease, visibility .6s; }
+.book .page.page_active { position: relative; }
+.book .page.turned { transform: rotateY(-100deg); visibility: hidden; pointer-events: none; }

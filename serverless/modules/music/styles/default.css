@@ -57,11 +57,11 @@
         }
 
 #audioPlayer {
-    position: absolute;
+    position: fixed;
     border-radius: 10px;
-    top: -20px;
+    bottom: 10px;
     pointer-events: initial;
     right: 0px;
     height: 40px;
-    width: 500px;
+    width: min(500px, 100%);
 }
