@@ -76,3 +76,5 @@ img { max-width: 100%; border: 0; }
     .logo { gap: .5rem; font-size: 1.05rem; white-space: nowrap; }
     .logo img { width: 32px; height: 32px; }
 }
+/* Marks what belongs to the paid version of an application */
+.page_content img.plusmark { display: inline-block; width: 1.1em; height: 1.1em; margin: 0 .2em; padding: 0; border: 0; vertical-align: -.18em; }
