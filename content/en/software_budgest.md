@@ -39,7 +39,7 @@ The screenshots show the demo database: a fictional couple, Anna and Ben.
 <div class="cards">
 <article class="card"><h3>Monthly overview</h3><p>Result of the household and of each person, everyone's share of shared expenses, 12-month projection.</p></article>
 <article class="card"><h3>Recurring budget</h3><p>Monthly or yearly income and expenses, split equally, by weightings or by chosen amounts, with scenarios such as a leave or a new job.</p></article>
-<article class="card"><h3>Projects</h3><p>Works, car, trip: planned, paid, remaining and financing.</p></article>
+<article class="card"><h3>Projects</h3><p>Works, car, trip: planned, paid, remaining and financing. One project is free, unlimited projects&nbsp;<img class="plusmark" width="18" height="18" style="display: inline-block; width: 1.1em; height: 1.1em; margin: 0 .2em; vertical-align: -.18em" src="content/assets/plus.svg" alt="(BudGest Plus)" title="BudGest Plus" /></p></article>
 <article class="card"><h3>Loans</h3><p>Amortization schedule, total cost, renegotiation, early repayment and deferral. Installments go into the budget automatically.</p></article>
 <article class="card"><h3>Operations</h3><p>Actual expenses and income, bank statement import (CSV) with categorization rules, split between categories. Unlimited import&nbsp;<img class="plusmark" width="18" height="18" style="display: inline-block; width: 1.1em; height: 1.1em; margin: 0 .2em; vertical-align: -.18em" src="content/assets/plus.svg" alt="(BudGest Plus)" title="BudGest Plus" /></p></article>
 <article class="card"><h3>Taxes</h3><p>French income tax return prepared from your operations, box by box and per declarant.</p></article>
@@ -50,7 +50,7 @@ The screenshots show the demo database: a fictional couple, Anna and Ben.
 
 ## Price
 
-BudGest is free. A one-time purchase, BudGest Plus, adds furnished rentals, unlimited statement import (3 imports are free) and the AI connection (MCP server, on computers only). Your data is never locked.
+BudGest is free. A one-time purchase, BudGest Plus, adds unlimited projects (one is free), furnished rentals, unlimited statement import (3 imports are free) and the AI connection (MCP server, on computers only). Your data is never locked.
 
 On Linux, BudGest Plus is included at no cost. If you find the application useful, you can support it with a donation from *Settings › About*.
 

@@ -39,7 +39,7 @@ Les captures montrent la base de démonstration : un couple fictif, Anna et Ben.
 <div class="cards">
 <article class="card"><h3>Bilan du mois</h3><p>Résultat du foyer et de chaque personne, part de chacun dans les dépenses communes, projection sur 12 mois.</p></article>
 <article class="card"><h3>Budget récurrent</h3><p>Revenus et charges mensuels ou annuels, répartis à parts égales, selon des pondérations ou des montants choisis, avec des scénarios (congé, changement de poste…).</p></article>
-<article class="card"><h3>Projets</h3><p>Travaux, voiture, voyage : prévu, payé, reste à payer et financement.</p></article>
+<article class="card"><h3>Projets</h3><p>Travaux, voiture, voyage : prévu, payé, reste à payer et financement. Un projet gratuit, projets illimités&nbsp;<img class="plusmark" width="18" height="18" style="display: inline-block; width: 1.1em; height: 1.1em; margin: 0 .2em; vertical-align: -.18em" src="content/assets/plus.svg" alt="(BudGest Plus)" title="BudGest Plus" /></p></article>
 <article class="card"><h3>Crédits</h3><p>Tableau d’amortissement, coût total, renégociation, remboursement anticipé et différé. Les échéances sont reportées automatiquement dans le budget.</p></article>
 <article class="card"><h3>Opérations</h3><p>Dépenses et recettes réelles, import de relevés bancaires (CSV) avec règles de catégorisation, ventilation entre catégories. Import illimité&nbsp;<img class="plusmark" width="18" height="18" style="display: inline-block; width: 1.1em; height: 1.1em; margin: 0 .2em; vertical-align: -.18em" src="content/assets/plus.svg" alt="(BudGest Plus)" title="BudGest Plus" /></p></article>
 <article class="card"><h3>Impôts</h3><p>Déclaration de revenus préparée à partir de vos opérations, case par case et par déclarant.</p></article>
@@ -50,7 +50,7 @@ Les captures montrent la base de démonstration : un couple fictif, Anna et Ben.
 
 ## Prix
 
-BudGest est gratuit. Un achat unique, BudGest Plus, ajoute la location meublée, l'import de relevés illimité (3 imports sont offerts) et la connexion IA (serveur MCP, sur ordinateur uniquement). Vos données ne sont jamais bloquées.
+BudGest est gratuit. Un achat unique, BudGest Plus, ajoute les projets illimités (le premier est gratuit), la location meublée, l'import de relevés illimité (3 imports sont offerts) et la connexion IA (serveur MCP, sur ordinateur uniquement). Vos données ne sont jamais bloquées.
 
 Sur Linux, BudGest Plus est totalement gratuit. Si l'application vous est utile, vous pouvez la soutenir par un don depuis *Paramètres › À propos*.
 
