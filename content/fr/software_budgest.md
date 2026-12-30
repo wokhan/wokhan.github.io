@@ -42,12 +42,15 @@ Les captures montrent la base de démonstration : un couple fictif, Anna et Ben.
 <article class="card"><h3>Opérations</h3><p>Dépenses et recettes réelles, import de relevés bancaires (CSV) avec règles de catégorisation, ventilation entre catégories.</p></article>
 <article class="card"><h3>Impôts</h3><p>Déclaration de revenus préparée à partir de vos opérations, case par case et par déclarant.</p></article>
 <article class="card"><h3>Modules facultatifs</h3><p>Salaires, investissements (IR-PME, JEIC, JEIR) et location meublée LMNP.</p></article>
+<article class="card"><h3>Connexion IA (MCP)</h3><p>Un serveur MCP local permet à votre assistant IA de lire et de modifier la base ouverte. Versions pour ordinateur uniquement, avec BudGest Plus.</p></article>
 <article class="card"><h3>Vos données</h3><p>Protection par mot de passe (AES-256), sauvegardes automatiques. Ni publicité ni pistage.</p></article>
 </div>
 
 ## Prix
 
-BudGest est gratuit. Un achat unique, BudGest Plus, ajoute la location meublée et l'import de relevés illimité (3 imports sont offerts). Vos données ne sont jamais bloquées.
+BudGest est gratuit. Un achat unique, BudGest Plus, ajoute la location meublée, l'import de relevés illimité (3 imports sont offerts) et la connexion IA (serveur MCP, sur ordinateur uniquement). Vos données ne sont jamais bloquées.
+
+Sur Linux, BudGest Plus est totalement gratuit. Si l'application vous est utile, vous pouvez la soutenir par un don depuis *Paramètres › À propos*.
 
 L'interface est en français et en anglais, et une base de démonstration permet de découvrir l'application.
 

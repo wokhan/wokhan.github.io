@@ -42,12 +42,15 @@ The screenshots show the demo database: a fictional couple, Anna and Ben.
 <article class="card"><h3>Operations</h3><p>Actual expenses and income, bank statement import (CSV) with categorization rules, split between categories.</p></article>
 <article class="card"><h3>Taxes</h3><p>French income tax return prepared from your operations, box by box and per declarant.</p></article>
 <article class="card"><h3>Optional modules</h3><p>Salaries, investments (IR-PME, JEIC, JEIR) and French furnished rentals (LMNP).</p></article>
+<article class="card"><h3>AI connection (MCP)</h3><p>A local MCP server lets your AI assistant read and update the open database. Desktop versions only, with BudGest Plus.</p></article>
 <article class="card"><h3>Your data</h3><p>AES-256 password protection, automatic backups. No ads, no tracking.</p></article>
 </div>
 
 ## Price
 
-BudGest is free. A one-time purchase, BudGest Plus, adds furnished rentals and unlimited statement import (3 imports are free). Your data is never locked.
+BudGest is free. A one-time purchase, BudGest Plus, adds furnished rentals, unlimited statement import (3 imports are free) and the AI connection (MCP server, on computers only). Your data is never locked.
+
+On Linux, BudGest Plus is included at no cost. If you find the application useful, you can support it with a donation from *Settings › About*.
 
 The interface is available in French and English, and a demo database lets you discover the application.
 
