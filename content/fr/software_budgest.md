@@ -1,0 +1,54 @@
+<div class="product">
+<img class="appicon" src="content/assets/budgest.png" alt="" />
+<div><span class="tag ok">En préparation</span><h1>BudGest</h1></div>
+</div>
+
+<p class="muted">Windows · Linux · Android</p>
+
+Une version macOS existe aussi, mais les frais annuels d'Apple pour son store (99 $) ne permettent pas de la publier pour le moment. Si j'ai assez de demandes, je le ferai : [faites-le-moi savoir](mailto:budget.profile398@simplelogin.fr?subject=BudGest%20pour%20macOS).
+
+BudGest gère le budget d'un foyer, seul ou à plusieurs, sans compte et sans serveur : vos données restent dans un fichier sur votre appareil, ou dans le dossier cloud de votre choix, et peuvent être chiffrées par un mot de passe.
+
+## Captures d'écran
+
+<div data-module="imageboard" data-zoomable>
+
+![Bilan du mois et projection sur 12 mois](content/assets/budgest/fr/overview_mini.webp "Bilan du mois et projection sur 12 mois")
+![Budget récurrent, par personne](content/assets/budgest/fr/budget_mini.webp "Budget récurrent, par personne")
+![Dépenses et recettes réelles](content/assets/budgest/fr/operations_mini.webp "Dépenses et recettes réelles")
+![Synthèse des impôts](content/assets/budgest/fr/taxes_mini.webp "Synthèse des impôts")
+![Thème sombre](content/assets/budgest/fr/dark_mini.webp "Thème sombre")
+
+</div>
+
+<div data-module="imageboard" data-zoomable class="phones">
+
+![Bilan sur téléphone](content/assets/budgest/fr/phone-overview_mini.webp "Bilan sur téléphone")
+![Budget sur téléphone](content/assets/budgest/fr/phone-budget_mini.webp "Budget sur téléphone")
+![Opérations sur téléphone](content/assets/budgest/fr/phone-operations_mini.webp "Opérations sur téléphone")
+![Thème sombre sur téléphone](content/assets/budgest/fr/phone-dark_mini.webp "Thème sombre sur téléphone")
+
+</div>
+
+Les captures montrent la base de démonstration : un couple fictif, Anna et Ben.
+
+## Ce qu’il gère
+
+<div class="cards">
+<article class="card"><h3>Bilan du mois</h3><p>Résultat du foyer et de chaque personne, part de chacun dans les dépenses communes, projection sur 12 mois.</p></article>
+<article class="card"><h3>Budget récurrent</h3><p>Revenus et charges mensuels ou annuels, répartis à parts égales, selon des pondérations ou des montants choisis, avec des scénarios (congé, changement de poste…).</p></article>
+<article class="card"><h3>Projets</h3><p>Travaux, voiture, voyage : prévu, payé, reste à payer et financement.</p></article>
+<article class="card"><h3>Crédits</h3><p>Tableau d’amortissement, coût total, renégociation, remboursement anticipé et différé. Les échéances sont reportées automatiquement dans le budget.</p></article>
+<article class="card"><h3>Opérations</h3><p>Dépenses et recettes réelles, import de relevés bancaires (CSV) avec règles de catégorisation, ventilation entre catégories.</p></article>
+<article class="card"><h3>Impôts</h3><p>Déclaration de revenus préparée à partir de vos opérations, case par case et par déclarant.</p></article>
+<article class="card"><h3>Modules facultatifs</h3><p>Salaires, investissements (IR-PME, JEIC, JEIR) et location meublée LMNP.</p></article>
+<article class="card"><h3>Vos données</h3><p>Protection par mot de passe (AES-256), sauvegardes automatiques. Ni publicité ni pistage.</p></article>
+</div>
+
+## Prix
+
+BudGest est gratuit. Un achat unique, BudGest Plus, ajoute la location meublée et l'import de relevés illimité (3 imports sont offerts). Vos données ne sont jamais bloquées.
+
+L'interface est en français et en anglais, et une base de démonstration permet de découvrir l'application.
+
+[Lire la politique de confidentialité de BudGest →](content/budgest/privacy.html#fr)

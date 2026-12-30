@@ -26,7 +26,7 @@ img { max-width: 100%; border: 0; }
 /* Header */
 .header { position: sticky; top: 0; z-index: 100; background: var(--card); border-bottom: 1px solid var(--line); }
 .headerbar { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 4.5rem; }
-.logo { display: flex; align-items: center; gap: .75rem; color: var(--ink); font: 700 1.35rem 'Space Grotesk', system-ui, sans-serif; }
+.logo { margin-right: auto; display: flex; align-items: center; gap: .75rem; color: var(--ink); font: 700 1.35rem 'Space Grotesk', system-ui, sans-serif; }
 .logo:hover { text-decoration: none; }
 .logo .muted { font-weight: 500; }
 
@@ -63,8 +63,16 @@ img { max-width: 100%; border: 0; }
 .product { display: flex; align-items: center; gap: 1.25rem; margin-bottom: 1.5rem; }
 .product h1 { overflow-wrap: anywhere; }
 .product img { flex: none; width: 4.5rem; height: 4.5rem; object-fit: contain; background: #fff; border: 1px solid var(--line); border-radius: 1rem; padding: .5rem; }
+.product img.appicon { padding: 0; border: 0; }
 .product .tag { display: block; }
-.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.page_content > img.banner { display: block; max-width: 48rem; height: auto; border-radius: .9rem; }
-.product-meta { color: var(--muted); }
-.product-meta .tag { margin-right: .75rem; }
+
+.langswitch { display: flex; align-items: center; justify-content: center; flex: none; width: 2.75rem; height: 2.75rem; padding: 0; background: none; border: 0; border-radius: .5rem; cursor: pointer; }
+.langswitch:hover { background: var(--bg); }
+.langswitch img { display: block; width: 27px; height: 18px; border-radius: 3px; box-shadow: 0 0 0 1px var(--line); }
+/* Flag to the right of the menu, or just left of the menu button on small screens */
+@media (max-width: 45rem) { .headerbar { gap: .25rem; } }
+@media (max-width: 24rem) {
+    .headerbar { padding: 0 .75rem; }
+    .logo { gap: .5rem; font-size: 1.05rem; white-space: nowrap; }
+    .logo img { width: 32px; height: 32px; }
+}

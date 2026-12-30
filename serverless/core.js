@@ -2,11 +2,13 @@
 import { startRouter } from "./router.js";
 import { loadContent, renderContent } from "./content.js";
 import { mountAll } from "./loader.js";
+import { setupLanguage } from "./i18n.js";
 
 const bus = new EventTarget();
 
 // Events: "page:open" { page, previous }, "page:load" { page }, "page:unload" { page }
 const engine = {
+    lang: "en",
     pages: [...document.querySelectorAll(".page")],
     on(type, handler) {
         bus.addEventListener(type, function (e) { handler(e.detail); });
@@ -20,6 +22,8 @@ const engine = {
 };
 
 async function start() {
+    // Before the modules, so that the menu is built in the right language
+    engine.lang = setupLanguage();
     // Modules declared in index.html are mounted once and stay
     await mountAll(document.body, engine);
     // So is content declared outside of pages

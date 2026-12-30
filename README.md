@@ -3,11 +3,13 @@ Wokhan Solutions website, built on a client-side only "engine" in plain JavaScri
 ## Layout
 
 - `index.html`: site map. Each page is a `<div class="page" data-content="name">`, and `data-menu` elements build the menu.
-- `content/name.md`: the content of a page, in Markdown. HTML is allowed for what Markdown cannot do.
+- `content/en/name.md` and `content/fr/name.md`: the content of a page in each language, in Markdown. HTML is allowed for what Markdown cannot do.
+- Texts written in `index.html` take their French version from `data-title-fr`, `data-description-fr` and `data-text-fr`.
 - `serverless/`: the engine.
   - `core.js`: startup and events (`page:open`, `page:load`, `page:unload`)
   - `router.js`: URL anchor to page
   - `content.js`: fetches and renders Markdown
+  - `i18n.js`: language choice (`?lang=`, last choice, browser language)
   - `loader.js`: imports and mounts modules
   - `vendor/marked.js`: Markdown parser ([marked](https://github.com/markedjs/marked), MIT)
   - `modules/name/module.js`

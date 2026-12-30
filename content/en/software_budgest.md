@@ -1,7 +1,9 @@
-<h1 class="visually-hidden">BudGest</h1>
-<img class="banner" style="height: auto" src="content/assets/budgest/header.webp" width="1024" height="500" alt="BudGest: your household budget, simply. Recurring budget, projects, loans, taxes, rentals. Your data stays with you." />
+<div class="product">
+<img class="appicon" src="content/assets/budgest.png" alt="" />
+<div><span class="tag ok">In preparation</span><h1>BudGest</h1></div>
+</div>
 
-<p class="product-meta"><span class="tag ok">In preparation</span> Windows · Linux · Android</p>
+<p class="muted">Windows · Linux · Android</p>
 
 A macOS version exists too, but Apple's yearly developer fee ($99) keeps it off their store for now. If enough people ask for it, I will publish it: [let me know](mailto:budget.profile398@simplelogin.fr?subject=BudGest%20for%20macOS).
 
@@ -49,4 +51,4 @@ BudGest is free. A one-time purchase, BudGest Plus, adds furnished rentals and u
 
 The interface is available in French and English, and a demo database lets you discover the application.
 
-[Read the BudGest privacy policy →](content/budgest/privacy.html)
+[Read the BudGest privacy policy →](content/budgest/privacy.html#en)

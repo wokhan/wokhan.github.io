@@ -10,7 +10,7 @@ export async function renderContent(element, engine, signal) {
 
     try {
         // "no-cache" still uses the browser cache, after checking the file has not changed
-        const response = await fetch("content/" + name + ".md", { cache: "no-cache", signal: signal });
+        const response = await fetch("content/" + engine.lang + "/" + name + ".md", { cache: "no-cache", signal: signal });
         if (!response.ok) {
             throw new Error("HTTP " + response.status);
         }
@@ -20,7 +20,9 @@ export async function renderContent(element, engine, signal) {
             return function () { };
         }
         engine.log("Content", "Cannot load " + name + ": " + error.message);
-        inner.innerHTML = "<p>This page could not be loaded. Please try again later.</p>";
+        inner.innerHTML = engine.lang === "fr"
+            ? "<p>Impossible de charger cette page. Réessayez plus tard.</p>"
+            : "<p>This page could not be loaded. Please try again later.</p>";
     }
 
     element.replaceChildren(inner);

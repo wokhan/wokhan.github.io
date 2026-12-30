@@ -12,7 +12,7 @@ Every effort is made to keep the website up and running smoothly. However, Wokha
 
 ## Privacy policy
 
-This website does not use cookies nor any other means to track you nor customize your experience.
+This website does not use cookies nor any other means to track you. It only remembers the language you chose, in your own browser.
 Note : this does not apply to website administrators who need to store additional information on their own computers.
 This website does not have any advertising.
 This website does not collect data in any form.
