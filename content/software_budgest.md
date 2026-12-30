@@ -1,7 +1,9 @@
 <h1 class="visually-hidden">BudGest</h1>
-<img class="banner" src="content/assets/budgest/header.webp" width="1024" height="500" alt="BudGest: your household budget, simply. Recurring budget, projects, loans, taxes, rentals. Your data stays with you." />
+<img class="banner" style="height: auto" src="content/assets/budgest/header.webp" width="1024" height="500" alt="BudGest: your household budget, simply. Recurring budget, projects, loans, taxes, rentals. Your data stays with you." />
 
 <p class="product-meta"><span class="tag ok">In preparation</span> Windows · Linux · Android</p>
+
+A macOS version exists too, but Apple's yearly developer fee ($99) keeps it off their store for now. If enough people ask for it, I will publish it: [let me know](mailto:budget.profile398@simplelogin.fr?subject=BudGest%20for%20macOS).
 
 BudGest manages a household budget, alone or with others, with no account and no server: your data stays in a file on your device, or in the cloud folder of your choice, and can be encrypted with a password.
 
