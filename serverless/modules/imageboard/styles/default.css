@@ -6,3 +6,6 @@
 
 #zoomedImg { position: fixed; inset: 0; margin: auto; max-width: 94vw; max-height: 90vh; z-index: 2000; border-radius: .5rem; box-shadow: 0 0 0 100vmax rgb(0 0 0 / .75); cursor: zoom-out; transition: opacity .2s ease, transform .2s ease; }
 #zoomedImg.hidden { opacity: 0; transform: scale(.95); visibility: hidden; }
+
+/* Portrait pictures */
+.imageboard.phones { grid-template-columns: repeat(auto-fill, minmax(min(9rem, 45%), 1fr)); margin-top: 1.25rem; }

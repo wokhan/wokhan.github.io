@@ -1,23 +1,50 @@
-<div class="product">
-<img class="appicon" src="content/assets/budgest.png" alt="" />
-<div><span class="tag ok">In preparation</span><h1>BudGest</h1></div>
+<h1 class="visually-hidden">BudGest</h1>
+<img class="banner" src="content/assets/budgest/header.webp" width="1024" height="500" alt="BudGest: your household budget, simply. Recurring budget, projects, loans, taxes, rentals. Your data stays with you." />
+
+<p class="product-meta"><span class="tag ok">In preparation</span> Windows · Linux · Android</p>
+
+BudGest manages a household budget, alone or with others, with no account and no server: your data stays in a file on your device, or in the cloud folder of your choice, and can be encrypted with a password.
+
+## Screenshots
+
+<div data-module="imageboard" data-zoomable>
+
+![Monthly overview and 12-month projection](content/assets/budgest/overview_mini.webp "Monthly overview and 12-month projection")
+![Recurring budget, per person](content/assets/budgest/budget_mini.webp "Recurring budget, per person")
+![Actual expenses and income](content/assets/budgest/operations_mini.webp "Actual expenses and income")
+![Tax summary](content/assets/budgest/taxes_mini.webp "Tax summary")
+![Dark theme](content/assets/budgest/dark_mini.webp "Dark theme")
+
 </div>
 
-Your budget, on your device. No account, no ads, no tracking.\
-<span class="muted">Windows · Android · Web browser</span>
+<div data-module="imageboard" data-zoomable class="phones">
 
-<div class="cards">
-<div class="placeholder">Screenshot coming soon</div>
-<div class="placeholder">Screenshot coming soon</div>
+![Overview on a phone](content/assets/budgest/phone-overview_mini.webp "Overview on a phone")
+![Budget on a phone](content/assets/budgest/phone-budget_mini.webp "Budget on a phone")
+![Operations on a phone](content/assets/budgest/phone-operations_mini.webp "Operations on a phone")
+![Dark theme on a phone](content/assets/budgest/phone-dark_mini.webp "Dark theme on a phone")
+
 </div>
+
+The screenshots show the demo database: a fictional couple, Anna and Ben.
 
 ## What it handles
 
 <div class="cards">
-<article class="card"><h3>Everyday budget</h3><p>Income, expenses and operations, entered or imported.</p></article>
-<article class="card"><h3>The bigger picture</h3><p>Loans, taxes and investments alongside your budget.</p></article>
-<article class="card"><h3>Private by design</h3><p>Optional AES-256 password protection for each database.</p></article>
-<article class="card"><h3>Your storage</h3><p>Keep the file locally or in the synced folder you choose.</p></article>
+<article class="card"><h3>Monthly overview</h3><p>Result of the household and of each person, everyone's share of shared expenses, 12-month projection.</p></article>
+<article class="card"><h3>Recurring budget</h3><p>Monthly or yearly income and expenses, split equally, by weightings or by chosen amounts, with scenarios such as a leave or a new job.</p></article>
+<article class="card"><h3>Projects</h3><p>Works, car, trip: planned, paid, remaining and financing.</p></article>
+<article class="card"><h3>Loans</h3><p>Amortization schedule, total cost, renegotiation, early repayment and deferral. Installments go into the budget automatically.</p></article>
+<article class="card"><h3>Operations</h3><p>Actual expenses and income, bank statement import (CSV) with categorization rules, split between categories.</p></article>
+<article class="card"><h3>Taxes</h3><p>French income tax return prepared from your operations, box by box and per declarant.</p></article>
+<article class="card"><h3>Optional modules</h3><p>Salaries, investments (IR-PME, JEIC, JEIR) and French furnished rentals (LMNP).</p></article>
+<article class="card"><h3>Your data</h3><p>AES-256 password protection, automatic backups. No ads, no tracking.</p></article>
 </div>
+
+## Price
+
+BudGest is free. A one-time purchase, BudGest Plus, adds furnished rentals and unlimited statement import (3 imports are free). Your data is never locked.
+
+The interface is available in French and English, and a demo database lets you discover the application.
 
 [Read the BudGest privacy policy →](content/budgest/privacy.html)

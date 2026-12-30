@@ -63,6 +63,8 @@ img { max-width: 100%; border: 0; }
 .product { display: flex; align-items: center; gap: 1.25rem; margin-bottom: 1.5rem; }
 .product h1 { overflow-wrap: anywhere; }
 .product img { flex: none; width: 4.5rem; height: 4.5rem; object-fit: contain; background: #fff; border: 1px solid var(--line); border-radius: 1rem; padding: .5rem; }
-.product img.appicon { padding: 0; border: 0; }
 .product .tag { display: block; }
-.placeholder { display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 10; border: 2px dashed var(--line); border-radius: .9rem; color: var(--muted); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.page_content > img.banner { display: block; max-width: 48rem; height: auto; border-radius: .9rem; }
+.product-meta { color: var(--muted); }
+.product-meta .tag { margin-right: .75rem; }

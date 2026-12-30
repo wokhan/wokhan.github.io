@@ -18,7 +18,7 @@
 <article class="card">
 <span class="tag ok">New · In preparation</span>
 <h3>BudGest</h3>
-<p>A personal budget manager. Your data stays on your device.</p>
+<p>Household budget, loans, taxes and rentals. Your data stays with you.</p>
 <a href="#software_budgest">Discover BudGest →</a>
 </article>
 <article class="card">
