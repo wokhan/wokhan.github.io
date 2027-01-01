@@ -30,9 +30,9 @@ BudGest gère le budget d'un foyer, seul ou à plusieurs, sans compte et sans se
 
 </div>
 
-Les captures montrent la base de démonstration : un couple fictif, Anna et Ben.
+Les captures montrent la base de démonstration avec un couple fictif, Anna et Ben.
 
-## Ce qu’il gère
+## Fonctionnalités
 
 <p class="muted"><img class="plusmark" width="18" height="18" style="display: inline-block; width: 1.1em; height: 1.1em; margin: 0 .2em; vertical-align: -.18em" src="content/assets/plus.svg" alt="" /> Inclus dans BudGest Plus</p>
 
