@@ -30,9 +30,9 @@ BudGest manages a household budget, alone or with others, with no account and no
 
 </div>
 
-The screenshots show the demo database: a fictional couple, Anna and Ben.
+The screenshots show the demo database with a fictional couple, Anna and Ben.
 
-## What it handles
+## Features
 
 <p class="muted"><img class="plusmark" width="18" height="18" style="display: inline-block; width: 1.1em; height: 1.1em; margin: 0 .2em; vertical-align: -.18em" src="content/assets/plus.svg" alt="" /> Included in BudGest Plus</p>
 
