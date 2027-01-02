@@ -78,3 +78,5 @@ img { max-width: 100%; border: 0; }
 }
 /* Marks what belongs to the paid version of an application */
 .page_content img.plusmark { display: inline-block; width: 1.1em; height: 1.1em; margin: 0 .2em; padding: 0; border: 0; vertical-align: -.18em; }
+/* Side information, set apart from the rest of the page */
+.page_content p.note { padding: .9rem 1.1rem; border-radius: .75rem; border: 1px solid var(--line); background: rgb(74 123 166 / .12); }

@@ -5,11 +5,11 @@
 
 <p class="muted">Windows · Linux · Android</p>
 
-A macOS version exists too, but Apple's yearly developer fee ($99) keeps it off their store for now. If enough people ask for it, I will publish it: [let me know](mailto:budget.profile398@simplelogin.fr?subject=BudGest%20for%20macOS).
-
 BudGest manages a household budget, alone or with others, with no account and no server: your data stays in a file on your device, or in the cloud folder of your choice, and can be encrypted with a password.
 
 <p><strong>Made for France</strong>: taxes, salaries, investments and furnished rentals follow French rules and forms, and amounts are in euros. Elsewhere, the budget, projects, loans and operations remain usable, without the tax part.</p>
+
+<p class="note">A macOS version exists too, but Apple's yearly developer fee ($99) keeps it off their store for now. If enough people ask for it, I will publish it: <a href="mailto:budget.profile398@simplelogin.fr?subject=BudGest%20for%20macOS">let me know</a>.</p>
 
 ## Screenshots
 
