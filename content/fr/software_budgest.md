@@ -17,6 +17,7 @@ BudGest gère le budget d'un foyer, seul ou à plusieurs, sans compte et sans se
 ![Budget récurrent, par personne](content/assets/budgest/fr/budget_mini.webp "Budget récurrent, par personne")
 ![Dépenses et recettes réelles](content/assets/budgest/fr/operations_mini.webp "Dépenses et recettes réelles")
 ![Synthèse des impôts](content/assets/budgest/fr/taxes_mini.webp "Synthèse des impôts")
+![Investissements : valeur, gains et répartition](content/assets/budgest/fr/investments_mini.webp "Investissements : valeur, gains et répartition")
 ![Thème sombre](content/assets/budgest/fr/dark_mini.webp "Thème sombre")
 
 </div>
@@ -26,6 +27,7 @@ BudGest gère le budget d'un foyer, seul ou à plusieurs, sans compte et sans se
 ![Bilan sur téléphone](content/assets/budgest/fr/phone-overview_mini.webp "Bilan sur téléphone")
 ![Budget sur téléphone](content/assets/budgest/fr/phone-budget_mini.webp "Budget sur téléphone")
 ![Opérations sur téléphone](content/assets/budgest/fr/phone-operations_mini.webp "Opérations sur téléphone")
+![Investissements sur téléphone](content/assets/budgest/fr/phone-investments_mini.webp "Investissements sur téléphone")
 ![Thème sombre sur téléphone](content/assets/budgest/fr/phone-dark_mini.webp "Thème sombre sur téléphone")
 
 </div>

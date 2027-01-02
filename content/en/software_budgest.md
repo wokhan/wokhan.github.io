@@ -17,6 +17,7 @@ BudGest manages a household budget, alone or with others, with no account and no
 ![Recurring budget, per person](content/assets/budgest/budget_mini.webp "Recurring budget, per person")
 ![Actual expenses and income](content/assets/budgest/operations_mini.webp "Actual expenses and income")
 ![Tax summary](content/assets/budgest/taxes_mini.webp "Tax summary")
+![Investments: value, gains and breakdown](content/assets/budgest/investments_mini.webp "Investments: value, gains and breakdown")
 ![Dark theme](content/assets/budgest/dark_mini.webp "Dark theme")
 
 </div>
@@ -26,6 +27,7 @@ BudGest manages a household budget, alone or with others, with no account and no
 ![Overview on a phone](content/assets/budgest/phone-overview_mini.webp "Overview on a phone")
 ![Budget on a phone](content/assets/budgest/phone-budget_mini.webp "Budget on a phone")
 ![Operations on a phone](content/assets/budgest/phone-operations_mini.webp "Operations on a phone")
+![Investments on a phone](content/assets/budgest/phone-investments_mini.webp "Investments on a phone")
 ![Dark theme on a phone](content/assets/budgest/phone-dark_mini.webp "Dark theme on a phone")
 
 </div>
