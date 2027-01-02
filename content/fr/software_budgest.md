@@ -9,6 +9,8 @@ Une version macOS existe aussi, mais les frais annuels d'Apple pour son store (9
 
 BudGest gère le budget d'un foyer, seul ou à plusieurs, sans compte et sans serveur : vos données restent dans un fichier sur votre appareil, ou dans le dossier cloud de votre choix, et peuvent être chiffrées par un mot de passe.
 
+<p><strong>Conçu pour la France</strong> : les impôts, les salaires, les investissements et la location meublée suivent les règles et les formulaires français, et les montants sont en euros. Ailleurs, le budget, les projets, les crédits et les opérations restent utilisables, sans la partie fiscale.</p>
+
 ## Captures d'écran
 
 <div data-module="imageboard" data-zoomable>
@@ -45,10 +47,13 @@ Les captures montrent la base de démonstration avec un couple fictif, Anna et B
 <article class="card"><h3>Crédits</h3><p>Tableau d’amortissement, coût total, renégociation, remboursement anticipé et différé. Les échéances sont reportées automatiquement dans le budget.</p></article>
 <article class="card"><h3>Opérations</h3><p>Dépenses et recettes réelles, import de relevés bancaires (CSV) avec règles de catégorisation, ventilation entre catégories. Import illimité avec BudGest Plus&nbsp;<img class="plusmark" width="18" height="18" style="display: inline-block; width: 1.1em; height: 1.1em; margin: 0 .2em; vertical-align: -.18em" src="content/assets/plus.svg" alt="(BudGest Plus)" title="BudGest Plus" /></p></article>
 <article class="card"><h3>Impôts</h3><p>Déclaration de revenus préparée à partir de vos opérations, case par case et par déclarant.</p></article>
-<article class="card"><h3>Modules facultatifs</h3><p>Salaires, investissements (IR-PME, JEIC, JEIR) et location meublée LMNP avec BudGest Plus&nbsp;<img class="plusmark" width="18" height="18" style="display: inline-block; width: 1.1em; height: 1.1em; margin: 0 .2em; vertical-align: -.18em" src="content/assets/plus.svg" alt="(BudGest Plus)" title="BudGest Plus" />.</p></article>
+<article class="card"><h3>Investissements</h3><p>Prêts participatifs, comptes à terme, parts de PME, assurance vie, épargne… Versements et sommes reçues, valeur, gain réel et rendement annuel, niveau de risque, calendrier des échéances, durées de conservation fiscale et effet sur les impôts (IR-PME, JEIC, JEIR). Module facultatif.</p></article>
+<article class="card"><h3>Salaires et location meublée</h3><p>Historique des salaires, et location meublée LMNP au réel ou au micro-BIC, avec comparaison des deux. Modules facultatifs ; location meublée avec BudGest Plus&nbsp;<img class="plusmark" width="18" height="18" style="display: inline-block; width: 1.1em; height: 1.1em; margin: 0 .2em; vertical-align: -.18em" src="content/assets/plus.svg" alt="(BudGest Plus)" title="BudGest Plus" /></p></article>
 <article class="card"><h3>Connexion IA (MCP)&nbsp;<img class="plusmark" width="18" height="18" style="display: inline-block; width: 1.1em; height: 1.1em; margin: 0 .2em; vertical-align: -.18em" src="content/assets/plus.svg" alt="(BudGest Plus)" title="BudGest Plus" /></h3><p>Un serveur MCP local permet à votre assistant IA de lire et de modifier la base ouverte. Versions pour ordinateur uniquement, avec BudGest Plus.</p></article>
 <article class="card"><h3>Vos données</h3><p>Protection par mot de passe (AES-256), sauvegardes automatiques. Ni publicité ni pistage.</p></article>
 </div>
+
+<p class="muted">BudGest est une aide au calcul et au suivi : il ne remplace pas un expert-comptable ni un conseiller fiscal. Vérifiez les montants avant de les déclarer.</p>
 
 ## Prix
 

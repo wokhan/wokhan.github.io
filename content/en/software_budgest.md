@@ -9,6 +9,8 @@ A macOS version exists too, but Apple's yearly developer fee ($99) keeps it off 
 
 BudGest manages a household budget, alone or with others, with no account and no server: your data stays in a file on your device, or in the cloud folder of your choice, and can be encrypted with a password.
 
+<p><strong>Made for France</strong>: taxes, salaries, investments and furnished rentals follow French rules and forms, and amounts are in euros. Elsewhere, the budget, projects, loans and operations remain usable, without the tax part.</p>
+
 ## Screenshots
 
 <div data-module="imageboard" data-zoomable>
@@ -45,10 +47,13 @@ The screenshots show the demo database with a fictional couple, Anna and Ben.
 <article class="card"><h3>Loans</h3><p>Amortization schedule, total cost, renegotiation, early repayment and deferral. Installments go into the budget automatically.</p></article>
 <article class="card"><h3>Operations</h3><p>Actual expenses and income, bank statement import (CSV) with categorization rules, split between categories. Unlimited import with BudGest Plus&nbsp;<img class="plusmark" width="18" height="18" style="display: inline-block; width: 1.1em; height: 1.1em; margin: 0 .2em; vertical-align: -.18em" src="content/assets/plus.svg" alt="(BudGest Plus)" title="BudGest Plus" /></p></article>
 <article class="card"><h3>Taxes</h3><p>French income tax return prepared from your operations, box by box and per declarant.</p></article>
-<article class="card"><h3>Optional modules</h3><p>Salaries, investments (IR-PME, JEIC, JEIR) and French furnished rentals (LMNP) with BudGest Plus&nbsp;<img class="plusmark" width="18" height="18" style="display: inline-block; width: 1.1em; height: 1.1em; margin: 0 .2em; vertical-align: -.18em" src="content/assets/plus.svg" alt="(BudGest Plus)" title="BudGest Plus" />.</p></article>
+<article class="card"><h3>Investments</h3><p>Crowdloans, term deposits, SME shares, life insurance, savings… Contributions and money received, value, real gain and yearly return, risk level, maturities calendar, tax holding periods and tax effect (IR-PME, JEIC, JEIR). Optional module.</p></article>
+<article class="card"><h3>Salaries and furnished rentals</h3><p>Salary history, and French furnished rentals (LMNP) under the real regime or micro-BIC, with a comparison of both. Optional modules; furnished rentals with BudGest Plus&nbsp;<img class="plusmark" width="18" height="18" style="display: inline-block; width: 1.1em; height: 1.1em; margin: 0 .2em; vertical-align: -.18em" src="content/assets/plus.svg" alt="(BudGest Plus)" title="BudGest Plus" /></p></article>
 <article class="card"><h3>AI connection (MCP)&nbsp;<img class="plusmark" width="18" height="18" style="display: inline-block; width: 1.1em; height: 1.1em; margin: 0 .2em; vertical-align: -.18em" src="content/assets/plus.svg" alt="(BudGest Plus)" title="BudGest Plus" /></h3><p>A local MCP server lets your AI assistant read and update the open database. Desktop versions only, with BudGest Plus.</p></article>
 <article class="card"><h3>Your data</h3><p>AES-256 password protection, automatic backups. No ads, no tracking.</p></article>
 </div>
+
+<p class="muted">BudGest is a calculation and tracking aid: it does not replace an accountant or a tax advisor. Check the amounts before filing them.</p>
 
 ## Price
 
