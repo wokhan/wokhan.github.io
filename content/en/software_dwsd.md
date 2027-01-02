@@ -3,6 +3,8 @@
 <div><span class="tag">Free · Open source</span><h1>LINQPad Dynamic Web Service Driver</h1></div>
 </div>
 
+<p class="muted">Latest release: 1.0.0, May 1, 2020</p>
+
 An additional driver for [Joseph Albahari's LINQPad](http://www.linqpad.net), allowing to add almost any web service as a source.
 
 ## How to get it

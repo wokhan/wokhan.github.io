@@ -3,6 +3,8 @@
 <div><span class="tag">Free · Open source</span><h1>QuAnalyzer</h1></div>
 </div>
 
+<p class="muted">No release yet · last commit: January 22, 2026</p>
+
 QuAnalyzer is a data-oriented tool I started working on around 2012. It has evolved a lot since, but has never been publicly released.
 
 ## How to get it

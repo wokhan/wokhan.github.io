@@ -3,6 +3,8 @@
 <div><span class="tag">Free · Open source</span><h1>WFN (Windows Firewall Notifier)</h1></div>
 </div>
 
+<p class="muted">Latest release: 2.6 alpha, March 13, 2023 · nightly build: July 19, 2025</p>
+
 The renowned open-source Windows Firewall extender!\
 Please note that WFN is maintained by the open-source community at GitHub (well, not all of it, we're only 3 😉).
 

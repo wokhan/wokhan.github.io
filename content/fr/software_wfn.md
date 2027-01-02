@@ -3,6 +3,8 @@
 <div><span class="tag">Gratuit · Open source</span><h1>WFN (Windows Firewall Notifier)</h1></div>
 </div>
 
+<p class="muted">Dernière version : 2.6 alpha, 13 mars 2023 · version « nightly » : 19 juillet 2025</p>
+
 La fameuse extension open source du pare-feu Windows !\
 WFN est maintenu par la communauté open source sur GitHub (enfin, pas toute, nous ne sommes que 3 😉).
 
